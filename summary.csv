@@ -1,0 +1,8 @@
+metric,key,value
+count,music,4
+count,dance,3
+count,astronomy,1
+average,music,4.04
+average,dance,4.6
+average,astronomy,10.67
+unique_users,,7
