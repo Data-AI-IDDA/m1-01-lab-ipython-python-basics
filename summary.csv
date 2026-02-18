@@ -1,0 +1,7 @@
+count,login,2
+count,purchase,2
+count,logout,1
+average,login,4.0
+average,purchase,17.5
+average,logout,1.0
+unique_users,,3
