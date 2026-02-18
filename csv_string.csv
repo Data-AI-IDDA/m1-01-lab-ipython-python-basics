@@ -1,0 +1,12 @@
+metric , key , value 
+count, login , 3
+count, logout , 2
+count, purchase , 2
+count, video_play , 2
+count, share , 1
+avg, login , 3
+avg, logout , 4
+avg, purchase , 4
+avg, video_play , 4
+avg, share , 4
+unique_users,total , 10
