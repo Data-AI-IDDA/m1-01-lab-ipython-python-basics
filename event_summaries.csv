@@ -1,0 +1,8 @@
+metric,key,value
+event_count,login,3
+event_count,video_play,4
+event_count,logout,3
+event_avg_duration,login,3.67
+event_avg_duration,video_play,4.81
+event_avg_duration,logout,0.92
+unique_users,total,10
