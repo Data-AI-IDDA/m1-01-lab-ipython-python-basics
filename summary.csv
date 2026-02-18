@@ -1,0 +1,14 @@
+metric,key,value
+count,login,2
+count,video_play,2
+count,logout,2
+count,upload,1
+count,download,2
+count,comment,1
+average,login,27.5
+average,video_play,160.0
+average,logout,7.5
+average,upload,300.0
+average,download,62.5
+average,comment,15.0
+unique_users,,8
