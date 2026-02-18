@@ -1,0 +1,14 @@
+metric,key,value
+event_count,login,2
+event_count,view_page,3
+event_count,logout,1
+event_count,comment,1
+event_count,download,1
+event_count,search,1
+event_avg_duration,login,0.06
+event_avg_duration,view_page,2.83
+event_avg_duration,logout,0.17
+event_avg_duration,comment,3.0
+event_avg_duration,download,10.0
+event_avg_duration,search,0.5
+unique_users,total,9
